@@ -2,7 +2,7 @@
 
 Date: 2026-09-20
 
-Next.js 16.4.3 App Router owns the web application. Bun 1.4.3 remains the package manager and
+The Next.js App Router owns the web application. Bun 1.4.3 remains the package manager and
 runtime tooling; Cargo and wasm-bindgen 0.2.127 remain the Rust/Wasm toolchain.
 
 ## Routes
